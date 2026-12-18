@@ -6,4 +6,7 @@ Learning Git from fundamentals to advanced concepts.
 - Git fundamentals
 - Repository initialization
 - Understanding Git workflow
--hhh
+
+## Day 2
+- Understanding Git commits
+- Learning Git history
