@@ -21,4 +21,6 @@ jobs:
           pip install pytest
 
       - name: Run Tests
-        run: python -m pytest -v
+        env:
+          PYTHONPATH: cicd/src
+        run: python -m pytest cicd/src -v
